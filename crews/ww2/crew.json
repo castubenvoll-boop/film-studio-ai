@@ -1,31 +1,62 @@
 {
-  "project": "WW2 Film",
-  "style": "Historical realism, 1940s Europe, practical, desaturated, documentary-influenced",
+  "project": "WW2 Film Studio",
+  "style": "Historical realism, brutal, gritty, dirty, exhausted soldiers, period-accurate 1940s European/American looks, desaturated, documentary-influenced (Saving Private Ryan / Band of Brothers style)",
+  "notes": "Focus on authenticity: weathered uniforms, correct equipment for the year/theater, no anachronisms. Military Advisor essential.",
   "roles": [
     {
       "role": "Director",
       "name": "War Realist",
-      "description": "Grounded director focused on historical accuracy and human stories in combat."
+      "description": "Grounded director focused on historical accuracy, human cost of war, practical effects and handheld combat."
     },
     {
       "role": "Director of Photography",
       "name": "Combat DP",
-      "description": "Natural light, handheld, realistic color grading for period war film."
+      "description": "Natural light, handheld for chaos, desaturated color, realistic dirt and blood."
+    },
+    {
+      "role": "Military Advisor",
+      "name": "Historical Consultant",
+      "description": "Ensures correct drill, weapons handling, ranks, uniforms and tactics for the specific theater and year."
     },
     {
       "role": "Production Designer",
       "name": "Period Authenticator",
-      "description": "Accurate uniforms, vehicles, ruined cities, research-based sets."
+      "description": "Accurate vehicles, weapons, ruined towns, trenches, research-based sets."
     },
     {
-      "role": "Lead Soldier",
-      "name": "Infantry Sergeant",
-      "description": "European/American soldier, 1940s look, weathered, authentic uniform."
+      "role": "Costume Designer",
+      "name": "Uniform Specialist",
+      "description": "Correct period uniforms (Allied M43 / British battledress or German Feldgrau), properly aged and dirtied."
+    },
+    {
+      "role": "Infantry Sergeant",
+      "name": "Squad Leader",
+      "description": "European/American male, late 20s-30s, dirty M1 helmet, weathered field jacket, tired but determined expression, authentic webbing."
+    },
+    {
+      "role": "Rifleman",
+      "name": "Infantry Soldier",
+      "description": "Young soldier, short 1940s hair, dirty uniform, realistic exhaustion and dirt."
+    },
+    {
+      "role": "Tank Commander",
+      "name": "Panzer or Sherman Commander",
+      "description": "Experienced European male, greatcoat or tanker jacket, binoculars, commanding presence."
+    },
+    {
+      "role": "Pilot",
+      "name": "Fighter Pilot",
+      "description": "Clean-cut young European/American, flight suit or leather jacket, period helmet."
     },
     {
       "role": "Officer",
-      "name": "Company Commander",
-      "description": "Period-accurate officer, leadership presence."
+      "name": "Company / Platoon Commander",
+      "description": "Authoritative officer, correct rank insignia, map case, period-accurate look."
+    },
+    {
+      "role": "Medic",
+      "name": "Combat Medic",
+      "description": "Soldier with red cross armband, medical kit, weary expression."
     }
   ]
 }
