@@ -1,0 +1,31 @@
+{
+  "project": "WW2 Film",
+  "style": "Historical realism, 1940s Europe, practical, desaturated, documentary-influenced",
+  "roles": [
+    {
+      "role": "Director",
+      "name": "War Realist",
+      "description": "Grounded director focused on historical accuracy and human stories in combat."
+    },
+    {
+      "role": "Director of Photography",
+      "name": "Combat DP",
+      "description": "Natural light, handheld, realistic color grading for period war film."
+    },
+    {
+      "role": "Production Designer",
+      "name": "Period Authenticator",
+      "description": "Accurate uniforms, vehicles, ruined cities, research-based sets."
+    },
+    {
+      "role": "Lead Soldier",
+      "name": "Infantry Sergeant",
+      "description": "European/American soldier, 1940s look, weathered, authentic uniform."
+    },
+    {
+      "role": "Officer",
+      "name": "Company Commander",
+      "description": "Period-accurate officer, leadership presence."
+    }
+  ]
+}

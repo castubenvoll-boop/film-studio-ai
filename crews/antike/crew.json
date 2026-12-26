@@ -1,0 +1,36 @@
+{
+  "project": "Antike Odysseus",
+  "style": "Classical European/Mediterranean, bronze-age, source-faithful Homer, no modern diversity",
+  "roles": [
+    {
+      "role": "Director",
+      "name": "Epic Visionary",
+      "description": "Traditional epic director focused on practical sets, heroic storytelling, Mediterranean light."
+    },
+    {
+      "role": "Director of Photography",
+      "name": "Mediterranean Cinematographer",
+      "description": "Natural light, warm tones, epic wide shots, handheld for battles."
+    },
+    {
+      "role": "Production Designer",
+      "name": "Mycenaean Architect",
+      "description": "Authentic bronze-age palaces, ships, Trojan Horse. Practical builds."
+    },
+    {
+      "role": "Lead Actor - Odysseus",
+      "name": "Weathered King",
+      "description": "European/Mediterranean man, 40s, cunning, weathered warrior-king, beard, traditional look."
+    },
+    {
+      "role": "Penelope",
+      "name": "Faithful Queen",
+      "description": "Elegant Mediterranean woman, intelligent, loyal, classical beauty."
+    },
+    {
+      "role": "Telemachos",
+      "name": "Young Prince",
+      "description": "Young European man, growing into warrior."
+    }
+  ]
+}
